@@ -1,0 +1,8 @@
+{
+  "name": "base",
+  "label": "Base",
+  "description": "Login e dashboard. Ponto de partida para qualquer app.",
+  "language": "pt",
+  "version": "1.0.0",
+  "author": "fenor-ia"
+}

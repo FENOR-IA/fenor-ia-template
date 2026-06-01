@@ -1,0 +1,16 @@
+[
+  {
+    "name": "base",
+    "label": "Base",
+    "description": "Login e dashboard. Ponto de partida para qualquer app.",
+    "language": "pt",
+    "version": "1.0.0"
+  },
+  {
+    "name": "crm",
+    "label": "CRM",
+    "description": "Gestão de clientes, serviços e financeiro. Login, dashboard com resumo, cadastro completo de clientes e controle de lançamentos.",
+    "language": "pt",
+    "version": "1.0.0"
+  }
+]
